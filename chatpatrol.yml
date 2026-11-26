@@ -10,7 +10,6 @@ BLACKLISTED-WORDS:
   - -3417976300446998696
   - 3417976300446998696
   - faggot
-  - fag
   - f@g
   - f@ggot
   - n1gger
@@ -44,3 +43,4 @@ BLACKLISTED-PATTERNS:
   - '(?:f|ph)+[ae]+[gq]+[aeiouy]*t+'
   - '\b(?:f|ph)+a+g+(?:s|z|y|ie)?\b'
   - '\bf+g+t+s?\b'
+  - '(?i)(?:^|\s)(fag)(?=\s|$)'
