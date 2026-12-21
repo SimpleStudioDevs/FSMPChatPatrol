@@ -1734,4 +1734,5 @@ EXTRA-BLACKLISTS:
     - 🖕
     PATTERNS: []
     COMMAND: "warn {player} Swearing/Inappropriate Language"
+    REPLACE: true
       
