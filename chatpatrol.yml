@@ -45,6 +45,13 @@ BLACKLISTED-PATTERNS:
   - '\bf+g+t+s?\b'
   - '(?i)(?:^|\s)(fag)(?=\s|$)'
 
+EXTRA-BLACKLISTS:
+  warn:
+    WORDS: []
+    PATTERNS: []
+    COMMAND: ""
+    REPLACE: true
+
 
 
 
